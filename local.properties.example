@@ -1,0 +1,5 @@
+# Copy this file to local.properties and fill in your own values.
+# local.properties is ignored by git: never commit real keys.
+sdk.dir=/path/to/your/Android/sdk
+GEMINI_API_KEY=your-gemini-api-key
+MAPS_API_KEY=your-google-maps-api-key
